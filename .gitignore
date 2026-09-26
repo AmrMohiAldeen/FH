@@ -1,0 +1,46 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+/.analysis_deps/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Compiled code and packaging artifacts
+build/
+dist/
+*.egg-info/
+*.o
+*.obj
+*.so
+*.dll
+*.pyd
+
+# Generated experiment outputs and report bundle
+/Results/
+/Results2/
+/Compression_Study_Professor_Package/
+
+# Large input data: copy these separately to the other device.
+# Phase 1 requires checkpoints and CIFAR-10 at these paths.
+# Keep Data Compression/CIPHER_models/cifar10_models/ source code tracked.
+/Data Compression/Datasets/
+/Data Compression/CIPHER_models/checkpoint/
+/Data Compression/CIPHER_models/weights_import/
+
+# Machine-specific editor settings and local credentials
+/.vscode/
+.env
+.env.*
+!.env.example
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

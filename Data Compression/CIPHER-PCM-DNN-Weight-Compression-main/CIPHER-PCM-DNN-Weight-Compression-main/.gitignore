@@ -1,0 +1,22 @@
+# Data, model, and results — not part of the compression algorithms
+checkpoint/
+cifar10_models/
+copy/
+Datasets/
+injected_error_levels/
+Results/
+weights_import/
+
+# Common Python / experiment artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.npy
+*.npz
+.DS_Store
+
+# Environment
+venv/
+.env
