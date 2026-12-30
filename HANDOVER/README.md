@@ -1,14 +1,14 @@
 # FH research handover
 
 **Prepared:** 30 December 2026  
-**Author / contact:** Amr Mohi Aldeen — `amrmohi117@gmail.com`  
+**Author / contact:** Amr Mohi Aldeen  
 **Workspace:** `C:\Users\Pc\Desktop\AUS\FH`  
 **GitHub remote:** `git@github.com:AmrMohiAldeen/FH.git` (branch `master`)
 
 This folder is the entry point for the professor and for any student who continues the work. It explains what was studied, every experiment that was run, all measured findings, what is still unfinished, how to reproduce or extend the work, and where every artifact lives. **No new experiments, model inference, or codec runs were performed to prepare this handover**; all numbers are copied from results already saved in the workspace and `D:\Results`. During handover, the existing full-accuracy artifact verifier was run once and wrote `Results3/full_accuracy_20261019/verification.json` (`passed`, 99/99); it checks existing prediction artifacts and does not rerun inference or compression.
 
 ## Status at handover
-
+ 
 Research activity is paused because the author's new startup now demands all available time. The work is left in a usable, documented state rather than partially deleted or silently abandoned.
 
 ### At a glance

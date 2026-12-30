@@ -29,6 +29,11 @@ dist/
 /.sweep_test_tmp/
 /FH_Research_Handover_*
 
+# Large raw-data archives and upload staging kept local
+/Results3.zip
+/bdi_fpc.zip
+/bdi_fpc/
+
 # Keep the legacy report, key CSVs, config and notes in Git; the two
 # multi-GB raw/histogram folders stay local / in the Drive archive.
 /Compression_Study_Professor_Package/03_Histograms_and_Distributions/
