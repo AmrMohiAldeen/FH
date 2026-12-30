@@ -1,0 +1,62 @@
+[
+  {
+    "number": "1",
+    "stem": "01_size_histograms"
+  },
+  {
+    "number": "2",
+    "stem": "02_empirical_cdfs"
+  },
+  {
+    "number": "3",
+    "stem": "03_granularity_percentiles"
+  },
+  {
+    "number": "4",
+    "stem": "04_model_size_categories"
+  },
+  {
+    "number": "5",
+    "stem": "05_layer_percentiles"
+  },
+  {
+    "number": "6",
+    "stem": "06_paired_codec_wins"
+  },
+  {
+    "number": "7",
+    "stem": "07_capacity_and_tail_sizes"
+  },
+  {
+    "number": "8",
+    "stem": "08_sparsity_and_role_comparison"
+  },
+  {
+    "number": "9",
+    "stem": "09_raw_block_concentration"
+  },
+  {
+    "number": "S1",
+    "stem": "S01_aggregation_sensitivity"
+  },
+  {
+    "number": "S2",
+    "stem": "S02_weight_model_cdfs"
+  },
+  {
+    "number": "S3",
+    "stem": "S03_output_model_cdfs"
+  },
+  {
+    "number": "S4",
+    "stem": "S04_codec_category_frequency"
+  },
+  {
+    "number": "S5",
+    "stem": "S05_activation_input_variability"
+  },
+  {
+    "number": "S6",
+    "stem": "S06_smoke_encoded_accounting"
+  }
+]

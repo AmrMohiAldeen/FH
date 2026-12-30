@@ -1,0 +1,11 @@
+Python: 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+Platform: Windows-11-10.0.26200-SP0
+Compiler: gcc.EXE (Rev13, Built by MSYS2 project) 15.2.0
+CPU: AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD
+GPU: {"available": false, "device_count": 0, "devices": []}
+Packages:
+  matplotlib: 3.11.2
+  numpy: 2.3.5
+  pandas: 2.3.3
+  torch: 2.14.0+cpu
+  torchvision: 0.29.0+cpu

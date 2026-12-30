@@ -1,0 +1,12 @@
+{
+  "title": "experiments_report_v2",
+  "date": "2026-10-20",
+  "pages": 135,
+  "figures": 100,
+  "runs": 18,
+  "new_inference": false,
+  "new_compression": false,
+  "source_files": 20855,
+  "tail_configurations": 231,
+  "tail_source_blocks": 84153139
+}

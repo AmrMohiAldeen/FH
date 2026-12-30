@@ -21,45 +21,41 @@ FPC_PATTERNS = tuple(f"{value:03b}" for value in range(8))
 
 class _BitWriter:
     def __init__(self) -> None:
-        self.bits: list[int] = []
+        self.value = 0
+        self.width = 0
 
     def write(self, value: int, width: int) -> None:
         if width < 0 or value < 0 or value >= (1 << width if width else 1):
             raise ValueError(f"value {value} does not fit {width} bits")
-        self.bits.extend((value >> bit) & 1 for bit in range(width))
+        self.value |= value << self.width
+        self.width += width
 
     def write_bytes(self, value: bytes) -> None:
-        for byte in value:
-            self.write(byte, 8)
+        self.write(int.from_bytes(value, "little"), len(value) * 8)
 
     def extend(self, other: "_BitWriter") -> None:
-        self.bits.extend(other.bits)
+        self.write(other.value, other.width)
 
     def to_bytes(self) -> tuple[bytes, int]:
-        padding = (-len(self.bits)) % 8
-        bits = self.bits + [0] * padding
-        result = bytearray(len(bits) // 8)
-        for index, bit in enumerate(bits):
-            result[index // 8] |= bit << (index % 8)
-        return bytes(result), padding
+        padding = (-self.width) % 8
+        return self.value.to_bytes((self.width + padding) // 8, "little"), padding
 
 
 class _BitReader:
     def __init__(self, data: bytes, start: int = 0) -> None:
         self.data = data
+        self.value = int.from_bytes(data, "little")
         self.position = start
 
     def read(self, width: int) -> int:
-        if self.position + width > len(self.data) * 8:
+        if width < 0 or self.position + width > len(self.data) * 8:
             raise ValueError("truncated encoded bit stream")
-        value = 0
-        for bit in range(width):
-            value |= ((self.data[self.position // 8] >> (self.position % 8)) & 1) << bit
-            self.position += 1
+        value = (self.value >> self.position) & ((1 << width) - 1)
+        self.position += width
         return value
 
     def read_bytes(self, width: int) -> bytes:
-        return bytes(self.read(8) for _ in range(width))
+        return self.read(width * 8).to_bytes(width, "little")
 
 
 @dataclass(frozen=True)

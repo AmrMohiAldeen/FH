@@ -1,0 +1,10 @@
+# Run from the repository root.
+
+# Weights-only run
+python -m compression_analysis.run --models all --representations fp32,int8,int16 --scope weights --primary-block-size 64 --block-sizes 32,64,128 --layouts layer-aligned,model-packed --plots all --output Results/bdi_fpc
+
+# Weights + 100 activation inputs (completed run represented by this package)
+python -m compression_analysis.run --models all --data weights,activations --activation-samples 100 --representations fp32,int8,int16 --primary-block-size 64 --block-sizes 32,64,128 --layouts layer-aligned,model-packed --plots all --output Results/bdi_fpc
+
+# Rebuild package reports and summarized CSVs
+python 06_Reproducibility/analysis_scripts/build_professor_package.py

@@ -25,7 +25,23 @@ dist/
 # Generated experiment outputs and report bundle
 /Results/
 /Results2/
-/Compression_Study_Professor_Package/
+/Results3/
+/.sweep_test_tmp/
+/FH_Research_Handover_*
+
+# Keep the legacy report, key CSVs, config and notes in Git; the two
+# multi-GB raw/histogram folders stay local / in the Drive archive.
+/Compression_Study_Professor_Package/03_Histograms_and_Distributions/
+/Compression_Study_Professor_Package/07_Raw_Results/
+
+# Large consolidated-report tables (one CSV alone is >100 MB) and QA images
+# stay local / in the Drive archive; the HTML/PDF, scripts, figures and notes
+# are tracked.
+/experiments_report_v2/tables/
+/experiments_report_v2/qa/
+/bdi_fpc_comparison/comprehensive_qa/
+/professor_report/qa/
+/professor_report/versions/
 
 # Large input data: copy these separately to the other device.
 # Phase 1 requires checkpoints and CIFAR-10 at these paths.

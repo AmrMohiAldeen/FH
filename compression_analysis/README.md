@@ -1,6 +1,62 @@
 # CIPHER BDI/FPC compression analysis
 
+## ConvNeXt checkpoint investigation (20 October 2026)
+
+`python -m compression_analysis.checkpoint_audit` audits the supplied ConvNeXtV2
+checkpoint and independently reruns FP32 inference on the complete CIFAR-10 test
+split. It checks exact strict loading, initialization defaults, a separate
+functional forward, and four input conventions on fixed training images only.
+The [audit findings](../Results3/convnext_checkpoint_audit_20261020/findings.md)
+distinguish reproduction of the weak baseline from establishing trained-model
+quality. The audit records input/source hashes and retains committed batch logits
+for restart. Use the existing `.analysis_deps` on `PYTHONPATH`; changed inputs or
+code require a fresh `--output`. Earlier experiments retain their original identities.
+
+## Full-test accuracy and controlled INT8 comparison (19 October 2026)
+
+`python -m compression_analysis.full_accuracy` runs/resumes all nine models across
+11 policies on the complete CIFAR-10 test split, with prediction-level historical
+reuse and batch-level commits. The controlled INT8 grid separates tensor/channel
+scaling from preserving all 1D weights. See the [batch README](../Results3/full_accuracy_20261019/README.md)
+for scope, progress, limitations, and the independent verifier. Existing physical
+weight measurements are joined without rerunning compression.
+
+## Physical weight-width extension (19 October 2026)
+
+The all-model extension uses the same physical codecs and policies for all nine
+registered checkpoints. Its [separate batch](../Results3/weight_widths_all_models_20261019/README.md)
+plans 216 configurations, referencing 86 completed configurations and measuring
+only the 130 missing ones. Run/resume with
+`python -m compression_analysis.weight_width_sweep --models all --output Results3/weight_widths_all_models_20261019`.
+The batch's `status.json` records completion. Verification and reports accept
+`--output` for either batch; they derive coverage from its immutable plan.
+
+Priority 4 extends GoogLeNet and Inception v3 physical weight measurements to
+16/32/64/128/256/512-byte blocks, using unchanged FP32/INT16/INT8 dynamic and
+INT8 channel policies. The batch has its own immutable plan and report in
+[`Results3/weight_widths_20261019`](../Results3/weight_widths_20261019/README.md).
+`status.json` records completion; previously completed configurations are
+referenced without recompression. The old professor report remains a snapshot
+of its prior dataset. This extension does not run new accuracy or activation
+experiments. Run/resume with `python -m compression_analysis.weight_width_sweep`.
+
 ## Phase 1 lossless block dataset
+
+Post-experiment reports and a labeled synthetic preview are available without
+running inference. See [PHASE1_REPORTING.md](PHASE1_REPORTING.md) for schema,
+accounting, provenance, and presentation details:
+
+```powershell
+python -m compression_analysis.phase1_reporting --mode preview --seed 20260928 --output Results2/phase1_preview
+python -m compression_analysis.phase1_reporting --mode real --input Results2/phase1
+```
+
+Open `Results2/phase1_preview/report_professor_preview.html` for the meeting
+layout, its explained companion, and `HOW_TO_READ_AND_PRESENT_REPORT.md` for
+the section-by-section guide. `report_professor_preview_v2.html` is a shorter,
+figure-led technical edition with inline graph explanations and two small
+reference tables. Synthetic data stays in `synthetic_raw/`, never
+in a real `raw/` directory.
 
 The architecture-neutral Phase 1 pipeline emits and round-trip checks real
 FPC and BDI streams independently. Primary sizes use canonical codec bits;
@@ -80,3 +136,18 @@ For instrumentation only, the source's combined `001 010` small-value branch
 is split at magnitude `0x0F`: values through `0x0F` are counted as `001`, and
 the remaining values through `0xFF` as `010`. Both retain the source's same
 one-byte footprint, so this split cannot change any compression result.
+
+## Validated physical and inference follow-up (14 October 2026)
+
+`validated_codecs.py` emits and decodes separately versioned packed/framed/fallback
+streams, fixing the BDI explicit-base selection in a new implementation. The old
+estimators and normalized-v2 codecs are preserved. `validated_experiments.py` writes
+resumable complete-tensor shards with source identity, exact bytes and structural
+metrics. `accuracy_validation.py` evaluates FP32 and explicitly documented quantized
+forward simulations; native integer kernels are not claimed.
+
+Completed experiments, full-test baselines, precise scope, independent checks and
+reproduction commands are in `../Results3/validated_20261014/README.md` and
+`../professor_report/methodology.md`. The revised professor report integrates those
+verified populations with separately labeled legacy estimates. Original Phase 1
+now refuses an existing output directory to preserve previous experiments.

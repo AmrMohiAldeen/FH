@@ -1,0 +1,16 @@
+Exported 01_size_histograms
+Exported 02_empirical_cdfs
+Exported 03_granularity_percentiles
+Exported 04_model_size_categories
+Exported 05_layer_percentiles
+Exported 06_paired_codec_wins
+Exported 07_capacity_and_tail_sizes
+Exported 08_sparsity_and_role_comparison
+Exported 09_raw_block_concentration
+Exported S01_aggregation_sensitivity
+Exported S02_weight_model_cdfs
+Exported S03_output_model_cdfs
+Exported S04_codec_category_frequency
+Exported S05_activation_input_variability
+Exported S06_smoke_encoded_accounting
+Wrote standalone report: C:\Users\Pc\Desktop\AUS\FH\professor_report\report_professor.html

@@ -1,0 +1,57 @@
+[
+  {
+    "number": "1",
+    "stem": "01_size_histograms",
+    "role": "main"
+  },
+  {
+    "number": "2a",
+    "stem": "02_empirical_cdfs_weights",
+    "role": "main"
+  },
+  {
+    "number": "2b",
+    "stem": "02_empirical_cdfs_outputs",
+    "role": "main"
+  },
+  {
+    "number": "3",
+    "stem": "03_capacity_coverage_int8",
+    "role": "main"
+  },
+  {
+    "number": "3b",
+    "stem": "03b_quantization_vs_compression",
+    "role": "main"
+  },
+  {
+    "number": "4",
+    "stem": "04_model_size_categories",
+    "role": "main"
+  },
+  {
+    "number": "5",
+    "stem": "05_layer_percentiles",
+    "role": "main"
+  },
+  {
+    "number": "6",
+    "stem": "06_paired_codec_wins",
+    "role": "main"
+  },
+  {
+    "number": "7",
+    "stem": "07_capacity_and_tail_sizes",
+    "role": "main"
+  },
+  {
+    "number": "8",
+    "stem": "08_sparsity_and_role_comparison",
+    "role": "main"
+  },
+  {
+    "number": "9",
+    "stem": "09_raw_block_concentration",
+    "role": "main"
+  }
+]

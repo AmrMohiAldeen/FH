@@ -1,0 +1,139 @@
+block_size_histograms (84260, 11) scopes: <ArrowStringArray>
+['layer', 'model']
+Length: 2, dtype: str
+scope  data_category  representation  block_size  codec
+layer  weights        fp32            32          bdi      10627463
+                                                  fpc      10627463
+                                      64          bdi       5313737
+                                                  fpc       5313737
+                                      128         bdi       2656888
+                                                  fpc       2656888
+                      int16           32          bdi       5313737
+                                                  fpc       5313737
+                                      64          bdi       2656888
+                                                  fpc       2656888
+                                      128         bdi       1328508
+                                                  fpc       1328508
+                      int8            32          bdi       2656888
+                                                  fpc       2656888
+                                      64          bdi       1328508
+                                                  fpc       1328508
+                                      128         bdi        664369
+                                                  fpc        664369
+model  weights        fp32            32          bdi      21254926
+                                                  fpc      21254926
+                                      64          bdi      10627469
+                                                  fpc      10627469
+                                      128         bdi       5313755
+                                                  fpc       5313755
+                      int16           32          bdi      10627469
+                                                  fpc      10627469
+                                      64          bdi       5313755
+                                                  fpc       5313755
+                                      128         bdi       2656943
+                                                  fpc       2656943
+                      int8            32          bdi       5313755
+                                                  fpc       5313755
+                                      64          bdi       2656943
+                                                  fpc       2656943
+                                      128         bdi       1328589
+                                                  fpc       1328589
+sizes: 1 128
+activation_block_size_histograms (873938, 18) scopes: <ArrowStringArray>
+['activation_module', 'activation_model']
+Length: 2, dtype: str
+scope              data_category      representation  block_size  codec
+activation_model   activation_input   fp32            32          bdi      496403600
+                                                                  fpc      496403600
+                                                      64          bdi      248201800
+                                                                  fpc      248201800
+                                                      128         bdi      124100900
+                                                                  fpc      124100900
+                                      int16           32          bdi      248201800
+                                                                  fpc      248201800
+                                                      64          bdi      124100900
+                                                                  fpc      124100900
+                                                      128         bdi       62051700
+                                                                  fpc       62051700
+                                      int8            32          bdi      124100900
+                                                                  fpc      124100900
+                                                      64          bdi       62051700
+                                                                  fpc       62051700
+                                                      128         bdi       31029500
+                                                                  fpc       31029500
+                   activation_output  fp32            32          bdi      377713800
+                                                                  fpc      377713800
+                                                      64          bdi      188856900
+                                                                  fpc      188856900
+                                                      128         bdi       94428900
+                                                                  fpc       94428900
+                                      int16           32          bdi      188856900
+                                                                  fpc      188856900
+                                                      64          bdi       94428900
+                                                                  fpc       94428900
+                                                      128         bdi       47216200
+                                                                  fpc       47216200
+                                      int8            32          bdi       94428900
+                                                                  fpc       94428900
+                                                      64          bdi       47216200
+                                                                  fpc       47216200
+                                                      128         bdi       23613200
+                                                                  fpc       23613200
+activation_module  activation_input   fp32            32          bdi      496403600
+                                                                  fpc      496403600
+                                                      64          bdi      248201800
+                                                                  fpc      248201800
+                                                      128         bdi      124100900
+                                                                  fpc      124100900
+                                      int16           32          bdi      248201800
+                                                                  fpc      248201800
+                                                      64          bdi      124100900
+                                                                  fpc      124100900
+                                                      128         bdi       62051700
+                                                                  fpc       62051700
+                                      int8            32          bdi      124100900
+                                                                  fpc      124100900
+                                                      64          bdi       62051700
+                                                                  fpc       62051700
+                                                      128         bdi       31029500
+                                                                  fpc       31029500
+                   activation_output  fp32            32          bdi      377713800
+                                                                  fpc      377713800
+                                                      64          bdi      188856900
+                                                                  fpc      188856900
+                                                      128         bdi       94428900
+                                                                  fpc       94428900
+                                      int16           32          bdi      188856900
+                                                                  fpc      188856900
+                                                      64          bdi       94428900
+                                                                  fpc       94428900
+                                                      128         bdi       47216200
+                                                                  fpc       47216200
+                                      int8            32          bdi       94428900
+                                                                  fpc       94428900
+                                                      64          bdi       47216200
+                                                                  fpc       47216200
+                                                      128         bdi       23613200
+                                                                  fpc       23613200
+sizes: 1 128
+bdi_fpc_difference_histograms (45824, 10) scopes: <ArrowStringArray>
+['layer', 'model']
+Length: 2, dtype: str
+activation_bdi_fpc_difference_histograms (513574, 17) scopes: <ArrowStringArray>
+['activation_module', 'activation_model']
+Length: 2, dtype: str
+model_summary (486, 26) models ['cct', 'convnextv2_nano', 'densenet121', 'googlenet', 'inception_v3', 'mobilenet_v2', 'mobilenet_v4', 'resnet18', 'vgg16_bn']
+padding bytes: 121968
+activation_model_summary (486, 27) models ['cct', 'convnextv2_nano', 'densenet121', 'googlenet', 'inception_v3', 'mobilenet_v2', 'mobilenet_v4', 'resnet18', 'vgg16_bn']
+padding bytes: 6479400
+layer_summary (22491, 39) models ['cct', 'convnextv2_nano', 'densenet121', 'googlenet', 'inception_v3', 'mobilenet_v2', 'mobilenet_v4', 'resnet18', 'vgg16_bn']
+padding bytes: 118392
+activation_module_summary (57672, 35) models ['cct', 'convnextv2_nano', 'densenet121', 'googlenet', 'inception_v3', 'mobilenet_v2', 'mobilenet_v4', 'resnet18', 'vgg16_bn']
+padding bytes: 6479400
+activation_block_results.parquet [('codec', 'VARCHAR', 'YES', None, None, None), ('selected_mode', 'VARCHAR', 'YES', None, None, None), ('explicit_base', 'VARCHAR', 'YES', None, None, None), ('block_id', 'BIGINT', 'YES', None, None, None), ('payload_bits', 'BIGINT', 'YES', None, None, None), ('metadata_bits', 'BIGINT', 'YES', None, None, None), ('mode_or_prefix_bits', 'BIGINT', 'YES', None, None, None), ('base_selector_bits', 'BIGINT', 'YES', None, None, None), ('framing_bits', 'BIGINT', 'YES', None, None, None), ('alignment_padding_bits', 'BIGINT', 'YES', None, None, None), ('canonical_codec_bits', 'BIGINT', 'YES', None, None, None), ('canonical_codec_bytes', 'BIGINT', 'YES', None, None, None), ('serialization_wrapper_bits', 'BIGINT', 'YES', None, None, None), ('serialized_stream_bits', 'BIGINT', 'YES', None, None, None), ('serialized_stream_bytes', 'BIGINT', 'YES', None, None, None), ('total_encoded_bits', 'BIGINT', 'YES', None, None, None), ('total_encoded_bytes', 'BIGINT', 'YES', None, None, None), ('bytes_saved', 'BIGINT', 'YES', None, None, None), ('zero_base_selector_count', 'BIGINT', 'YES', None, None, None), ('explicit_base_selector_count', 'BIGINT', 'YES', None, None, None), ('pattern_000_count', 'BIGINT', 'YES', None, None, None), ('pattern_001_count', 'BIGINT', 'YES', None, None, None), ('pattern_010_count', 'BIGINT', 'YES', None, None, None), ('pattern_011_count', 'BIGINT', 'YES', None, None, None), ('pattern_100_count', 'BIGINT', 'YES', None, None, None), ('pattern_101_count', 'BIGINT', 'YES', None, None, None), ('pattern_110_count', 'BIGINT', 'YES', None, None, None), ('pattern_111_count', 'BIGINT', 'YES', None, None, None), ('delta_width', 'INTEGER', 'YES', None, None, None), ('compression_ratio', 'DOUBLE', 'YES', None, None, None), ('percentage_saved', 'DOUBLE', 'YES', None, None, None), ('is_size_beneficial', 'BOOLEAN', 'YES', None, None, None), ('round_trip_status', 'BOOLEAN', 'YES', None, None, None), ('fpc_word_pattern_eligible', 'BOOLEAN', 'YES', None, None, None)]
+block_results.parquet [('codec', 'VARCHAR', 'YES', None, None, None), ('selected_mode', 'VARCHAR', 'YES', None, None, None), ('explicit_base', 'VARCHAR', 'YES', None, None, None), ('block_id', 'BIGINT', 'YES', None, None, None), ('payload_bits', 'BIGINT', 'YES', None, None, None), ('metadata_bits', 'BIGINT', 'YES', None, None, None), ('mode_or_prefix_bits', 'BIGINT', 'YES', None, None, None), ('base_selector_bits', 'BIGINT', 'YES', None, None, None), ('framing_bits', 'BIGINT', 'YES', None, None, None), ('alignment_padding_bits', 'BIGINT', 'YES', None, None, None), ('canonical_codec_bits', 'BIGINT', 'YES', None, None, None), ('canonical_codec_bytes', 'BIGINT', 'YES', None, None, None), ('serialization_wrapper_bits', 'BIGINT', 'YES', None, None, None), ('serialized_stream_bits', 'BIGINT', 'YES', None, None, None), ('serialized_stream_bytes', 'BIGINT', 'YES', None, None, None), ('total_encoded_bits', 'BIGINT', 'YES', None, None, None), ('total_encoded_bytes', 'BIGINT', 'YES', None, None, None), ('bytes_saved', 'BIGINT', 'YES', None, None, None), ('zero_base_selector_count', 'BIGINT', 'YES', None, None, None), ('explicit_base_selector_count', 'BIGINT', 'YES', None, None, None), ('pattern_000_count', 'BIGINT', 'YES', None, None, None), ('pattern_001_count', 'BIGINT', 'YES', None, None, None), ('pattern_010_count', 'BIGINT', 'YES', None, None, None), ('pattern_011_count', 'BIGINT', 'YES', None, None, None), ('pattern_100_count', 'BIGINT', 'YES', None, None, None), ('pattern_101_count', 'BIGINT', 'YES', None, None, None), ('pattern_110_count', 'BIGINT', 'YES', None, None, None), ('pattern_111_count', 'BIGINT', 'YES', None, None, None), ('delta_width', 'INTEGER', 'YES', None, None, None), ('compression_ratio', 'DOUBLE', 'YES', None, None, None), ('percentage_saved', 'DOUBLE', 'YES', None, None, None), ('is_size_beneficial', 'BOOLEAN', 'YES', None, None, None), ('round_trip_status', 'BOOLEAN', 'YES', None, None, None), ('fpc_word_pattern_eligible', 'BOOLEAN', 'YES', None, None, None)]
+near_redundancy_results.parquet [('model', 'VARCHAR', 'YES', None, None, None), ('layer_index', 'BIGINT', 'YES', None, None, None), ('layer_name', 'VARCHAR', 'YES', None, None, None), ('tensor_name', 'VARCHAR', 'YES', None, None, None), ('data_role', 'VARCHAR', 'YES', None, None, None), ('representation', 'VARCHAR', 'YES', None, None, None), ('sample_id', 'BIGINT', 'YES', None, None, None), ('row_width_bytes', 'INTEGER', 'YES', None, None, None), ('comparison_method', 'VARCHAR', 'YES', None, None, None), ('candidate_rule', 'VARCHAR', 'YES', None, None, None), ('left_row_index', 'BIGINT', 'YES', None, None, None), ('right_row_index', 'BIGINT', 'YES', None, None, None), ('left_source_byte_offset', 'BIGINT', 'YES', None, None, None), ('right_source_byte_offset', 'BIGINT', 'YES', None, None, None), ('differing_byte_count', 'BIGINT', 'YES', None, None, None), ('bit_hamming_distance', 'BIGINT', 'YES', None, None, None), ('normalized_bit_hamming_distance', 'DOUBLE', 'YES', None, None, None)]
+redundancy_results.parquet [('model', 'VARCHAR', 'YES', None, None, None), ('data_role', 'VARCHAR', 'YES', None, None, None), ('representation', 'VARCHAR', 'YES', None, None, None), ('row_width_bytes', 'INTEGER', 'YES', None, None, None), ('redundancy_scope', 'VARCHAR', 'YES', None, None, None), ('scope_name', 'VARCHAR', 'YES', None, None, None), ('total_rows', 'BIGINT', 'YES', None, None, None), ('all_zero_rows', 'BIGINT', 'YES', None, None, None), ('constant_rows', 'BIGINT', 'YES', None, None, None), ('unique_rows', 'BIGINT', 'YES', None, None, None), ('duplicate_rows', 'BIGINT', 'YES', None, None, None), ('duplicate_row_percentage', 'DOUBLE', 'YES', None, None, None), ('maximum_duplicate_count', 'BIGINT', 'YES', None, None, None), ('unique_bytes_after_exact_dedup', 'BIGINT', 'YES', None, None, None), ('potential_bytes_saved_by_exact_dedup', 'BIGINT', 'YES', None, None, None), ('hash_algorithm', 'VARCHAR', 'YES', None, None, None)]
+source_blocks.parquet [('block_id', 'BIGINT', 'YES', None, None, None), ('source_id', 'BIGINT', 'YES', None, None, None), ('logical_block_bytes', 'INTEGER', 'YES', None, None, None), ('block_index', 'BIGINT', 'YES', None, None, None), ('source_byte_offset', 'BIGINT', 'YES', None, None, None), ('actual_source_bytes', 'INTEGER', 'YES', None, None, None), ('is_tail', 'BOOLEAN', 'YES', None, None, None), ('block_class', 'VARCHAR', 'YES', None, None, None), ('total_values', 'BIGINT', 'YES', None, None, None), ('exact_zero_count', 'BIGINT', 'YES', None, None, None), ('nonzero_count', 'BIGINT', 'YES', None, None, None), ('unique_value_count', 'BIGINT', 'YES', None, None, None), ('unique_byte_count', 'BIGINT', 'YES', None, None, None), ('longest_zero_byte_run', 'BIGINT', 'YES', None, None, None), ('zero_byte_run_count', 'BIGINT', 'YES', None, None, None), ('exact_zero_percentage', 'DOUBLE', 'YES', None, None, None), ('nonzero_percentage', 'DOUBLE', 'YES', None, None, None), ('byte_entropy', 'DOUBLE', 'YES', None, None, None), ('bit_entropy', 'DOUBLE', 'YES', None, None, None), ('bit_one_fraction', 'DOUBLE', 'YES', None, None, None), ('repeated_byte_fraction', 'DOUBLE', 'YES', None, None, None), ('repeated_16bit_fraction', 'DOUBLE', 'YES', None, None, None), ('repeated_32bit_fraction', 'DOUBLE', 'YES', None, None, None), ('fraction_signed_4bit', 'DOUBLE', 'YES', None, None, None), ('fraction_signed_8bit', 'DOUBLE', 'YES', None, None, None), ('fraction_signed_16bit', 'DOUBLE', 'YES', None, None, None), ('minimum_value', 'DOUBLE', 'YES', None, None, None), ('maximum_value', 'DOUBLE', 'YES', None, None, None), ('dynamic_range', 'DOUBLE', 'YES', None, None, None), ('delta_min', 'DOUBLE', 'YES', None, None, None), ('delta_max', 'DOUBLE', 'YES', None, None, None), ('delta_mean_abs', 'DOUBLE', 'YES', None, None, None), ('fraction_delta_fits_int8', 'DOUBLE', 'YES', None, None, None), ('fraction_delta_fits_int16', 'DOUBLE', 'YES', None, None, None), ('fraction_delta_fits_int32', 'DOUBLE', 'YES', None, None, None)]
+tensor_sources.parquet [('source_id', 'BIGINT', 'YES', None, None, None), ('model', 'VARCHAR', 'YES', None, None, None), ('layer_index', 'BIGINT', 'YES', None, None, None), ('layer_name', 'VARCHAR', 'YES', None, None, None), ('layer_type', 'VARCHAR', 'YES', None, None, None), ('tensor_name', 'VARCHAR', 'YES', None, None, None), ('tensor_shape', 'VARCHAR', 'YES', None, None, None), ('data_role', 'VARCHAR', 'YES', None, None, None), ('representation', 'VARCHAR', 'YES', None, None, None), ('sample_id', 'BIGINT', 'YES', None, None, None), ('pytorch_batch_size', 'INTEGER', 'YES', None, None, None), ('source_bytes', 'BLOB', 'YES', None, None, None), ('quantization_scale_factor', 'DOUBLE', 'YES', None, None, None), ('quantization_scale', 'DOUBLE', 'YES', None, None, None), ('quantization_zero_point', 'BIGINT', 'YES', None, None, None), ('quantization_policy', 'VARCHAR', 'YES', None, None, None), ('quantization_rounding', 'VARCHAR', 'YES', None, None, None), ('quantization_clamp_min', 'BIGINT', 'YES', None, None, None), ('quantization_clamp_max', 'BIGINT', 'YES', None, None, None)]
+audit complete

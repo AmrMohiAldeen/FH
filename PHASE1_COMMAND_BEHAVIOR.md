@@ -1,5 +1,11 @@
 # Exact behavior of the Phase 1 command
 
+Update, 14 October 2026: the original Phase 1 runner now refuses an output directory
+containing a manifest or raw Parquet files, preserving earlier runs. The older
+overwrite behavior described below is superseded. Use a fresh output directory.
+New resumable physical-size and executable quantization experiments are documented
+in `Results3/validated_20261014/README.md`; the original codecs remain unchanged.
+
 This describes the checked-in `compression_analysis` code when the command is entered from the workspace root, `C:\Users\Pc\Desktop\AUS\FH`:
 
 ```powershell

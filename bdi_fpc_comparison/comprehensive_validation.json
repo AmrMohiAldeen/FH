@@ -1,0 +1,40 @@
+{
+  "pages": 22,
+  "physical_numeric_rows_checked": 72,
+  "paired_layer_rows": 523,
+  "layer_groups_reconciled": 11,
+  "existing_reports_unchanged": true,
+  "sources": {
+    "experiments_report_v2\\tables\\weight_widths_all_models_20261019\\physical_sizes.csv": "d342c84d21edf502a09cac6c3b4f87abb008945073855346dc144839fc700141",
+    "experiments_report_v2\\tables\\weight_widths_all_models_20261019\\best_measured_widths.csv": "751bfbd4ac7d75d38a383747209e126f8d64d4b77f064ba90568ff56b340ab64",
+    "professor_report\\tables\\validated_layers.csv": "393670e4566518bd6bc1a0ee4b1164ee42bfd241a55653daefb6aaded0187fb5",
+    "compression_analysis\\validated_codecs.py": "85efc6cf3cec3f1335225b15b10901c483b7e75968f2b8c18f05007695cfed60",
+    "compression_analysis\\codecs.py": "2b1c0d1e65eb85fe9fce68c561f6833e7ee0eb920c35d8d2516a692efe31b786",
+    "experiments_report_v2\\tables\\physical_capacity_histograms_64_128.csv": "f726f828f516b3ed65d8c448ffeb63ed0c1eb0b6b8582b43386c929b41c6c611",
+    "experiments_report_v2\\tables\\physical_capacity_histograms_256_512.csv": "fe441c73a5da96a3dedcee6da191506ea4c6c0989d7089f6aef771170ad574bd",
+    "professor_report\\tables\\validated_matched_codecs.csv": "85063859c760c6b10c939f39297d2b5bd245bf324cd5bdab3bbf72ecfed52ad3",
+    "professor_report\\tables\\validated_codec_modes.csv": "1b32cf37257b59e7deed537a23ba2f924c558059b23b0744f5941474f2303b1a",
+    "Results3\\full_accuracy_20261019\\accuracy.csv": "36f5036ecf004efbff1c17298cfee4f11ad00089be9f4a7598e85dc5a88fe360",
+    "Results3\\full_accuracy_20261019\\accuracy_storage.csv": "b69d062c689d52cca81ddc8e391a10072152e31bb9fcb00980b9c059be84febc",
+    "experiments_report_v2\\tables\\tail_compression\\capacity_targets.csv": "1cabdede3644b70b94b48ebad9d48d4de226b5b95a088b9813d92556887bcc93"
+  },
+  "layer_figures": 12,
+  "capacity_cdf_figures": 2,
+  "capacity_curves_verified": 48,
+  "capacity_models": [
+    "googlenet",
+    "inception_v3"
+  ],
+  "speed_section_removed": true,
+  "matched_populations_reconciled": 5,
+  "mode_populations_reconciled": 10,
+  "representation_cells_checked": 72,
+  "accuracy_storage_joins_checked": 9,
+  "capacity_target_rows_checked": 72,
+  "storage_decompositions_checked": 9,
+  "additional_figures": 4,
+  "previous_section_titles_preserved": true,
+  "readability_figures": 10,
+  "full_accuracy_matrix_results": 99,
+  "accuracy_change_matrix_results": 90
+}

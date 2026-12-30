@@ -1,0 +1,566 @@
+{
+  "matched": [
+    {
+      "key": "cct_weights_int8_dynamic_64",
+      "model": "cct",
+      "role": "weights",
+      "representation": "int8",
+      "policy": "dynamic",
+      "logical_bytes": "64",
+      "n": "5216",
+      "bdi_win_percent": "0.3834355828220859",
+      "fpc_win_percent": "0.0",
+      "tie_percent": "99.61656441717791",
+      "bdi_mean_advantage": "14.0",
+      "fpc_mean_advantage": "0.0",
+      "label": "CCT"
+    },
+    {
+      "key": "convnextv2_nano_weights_int8_dynamic_64",
+      "model": "convnextv2_nano",
+      "role": "weights",
+      "representation": "int8",
+      "policy": "dynamic",
+      "logical_bytes": "64",
+      "n": "52502",
+      "bdi_win_percent": "0.0609500590453697",
+      "fpc_win_percent": "0.0",
+      "tie_percent": "99.93904994095463",
+      "bdi_mean_advantage": "14.0",
+      "fpc_mean_advantage": "0.0",
+      "label": "ConvNeXtV2 Nano"
+    },
+    {
+      "key": "googlenet_weights_int8_dynamic_64",
+      "model": "googlenet",
+      "role": "weights",
+      "representation": "int8",
+      "policy": "dynamic",
+      "logical_bytes": "64",
+      "n": "85673",
+      "bdi_win_percent": "41.45179928332146",
+      "fpc_win_percent": "38.48587069438446",
+      "tie_percent": "20.062330022294073",
+      "bdi_mean_advantage": "1.0",
+      "fpc_mean_advantage": "23.8529964818634",
+      "label": "GoogLeNet"
+    },
+    {
+      "key": "inception_v3_weights_int8_dynamic_64",
+      "model": "inception_v3",
+      "role": "weights",
+      "representation": "int8",
+      "policy": "dynamic",
+      "logical_bytes": "64",
+      "n": "337830",
+      "bdi_win_percent": "57.31077761004055",
+      "fpc_win_percent": "27.35133055086878",
+      "tie_percent": "15.337891839090666",
+      "bdi_mean_advantage": "1.0000051649424366",
+      "fpc_mean_advantage": "25.618337463880263",
+      "label": "Inception v3"
+    },
+    {
+      "key": "mobilenet_v4_weights_int8_dynamic_64",
+      "model": "mobilenet_v4",
+      "role": "weights",
+      "representation": "int8",
+      "policy": "dynamic",
+      "logical_bytes": "64",
+      "n": "4456",
+      "bdi_win_percent": "0.8752244165170557",
+      "fpc_win_percent": "0.0",
+      "tie_percent": "99.12477558348294",
+      "bdi_mean_advantage": "14.0",
+      "fpc_mean_advantage": "0.0",
+      "label": "MobileNetV4"
+    }
+  ],
+  "mode_shares": {
+    "cct": {
+      "bdi": {
+        "raw": 99.61656441717791,
+        "repeat_8byte": 0.3834355828220859
+      },
+      "fpc": {
+        "fpc": 0.3834355828220859,
+        "raw": 99.61656441717791
+      }
+    },
+    "convnextv2_nano": {
+      "bdi": {
+        "raw": 99.93904994095463,
+        "repeat_8byte": 0.0609500590453697
+      },
+      "fpc": {
+        "fpc": 0.0609500590453697,
+        "raw": 99.93904994095463
+      }
+    },
+    "googlenet": {
+      "bdi": {
+        "base_delta": 9.535092736334668,
+        "raw": 49.01310798034387,
+        "zero": 41.45179928332146
+      },
+      "fpc": {
+        "fpc": 79.93766997770592,
+        "raw": 20.06233002229407
+      }
+    },
+    "inception_v3": {
+      "bdi": {
+        "base_delta": 8.303288636296362,
+        "raw": 34.386525767397806,
+        "zero": 57.310185596305836
+      },
+      "fpc": {
+        "fpc": 84.66240416777669,
+        "raw": 15.337595832223307
+      }
+    },
+    "mobilenet_v4": {
+      "bdi": {
+        "raw": 99.12477558348294,
+        "repeat_8byte": 0.8752244165170556
+      },
+      "fpc": {
+        "fpc": 0.8752244165170556,
+        "raw": 99.12477558348294
+      }
+    }
+  },
+  "representation": [
+    {
+      "model": "cct",
+      "label": "CCT",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": 0.18213190184048766,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.1452861388036797,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.10155051763803824,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -3.884630875663375,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": -0.03954179447853701,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.22616708205520641,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": -0.006290740030667763,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -4.761241944655037,
+          "width": 512
+        }
+      }
+    },
+    {
+      "model": "convnextv2_nano",
+      "label": "ConvNeXtV2 Nano",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": -0.12344834152553386,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.1310653035478282,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": -0.14002118467562052,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -2.6754563051455404,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": -0.1654755245587447,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.2024743225069292,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": -0.16120586030015094,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -2.8431937203861724,
+          "width": 512
+        }
+      }
+    },
+    {
+      "model": "densenet121",
+      "label": "DenseNet121",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": 0.39937642018502695,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.3825460706864514,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.362812440705107,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": 0.976283738329653,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": 0.05033196463363199,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.20970868563177092,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.17259152817693524,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -0.3950106135398812,
+          "width": 512
+        }
+      }
+    },
+    {
+      "model": "googlenet",
+      "label": "GoogLeNet",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": -0.19541564426575064,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 21.109029027919203,
+          "width": 64
+        },
+        "int8_dynamic": {
+          "saving": 50.2757747148705,
+          "width": 16
+        },
+        "int8_channel": {
+          "saving": 7.120891217158798,
+          "width": 16
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": -0.19541564426575064,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 27.801238697667905,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 59.356208368466966,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": 15.91279644268775,
+          "width": 256
+        }
+      }
+    },
+    {
+      "model": "inception_v3",
+      "label": "Inception v3",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": -0.19535600327371672,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 30.01387803571336,
+          "width": 64
+        },
+        "int8_dynamic": {
+          "saving": 62.730825768793316,
+          "width": 16
+        },
+        "int8_channel": {
+          "saving": 6.989875863749118,
+          "width": 16
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": -0.19535600327371672,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 40.42378073822807,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 71.3416874418646,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": 17.523873065792582,
+          "width": 256
+        }
+      }
+    },
+    {
+      "model": "mobilenet_v2",
+      "label": "MobileNetV2",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": 0.5585087690843871,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.5361738246615677,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.5095926502602266,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -3.260415785913584,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": 0.1164953757767151,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.2151273012989563,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.2693709182128856,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -4.988629477748652,
+          "width": 512
+        }
+      }
+    },
+    {
+      "model": "mobilenet_v4",
+      "label": "MobileNetV4",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": 0.8208722850425398,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.7534356806986109,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.6682433945364941,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -4.358918684181967,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": 0.22645054299149647,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.2555768584863394,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 0.367708799820865,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -6.664585821300628,
+          "width": 512
+        }
+      }
+    },
+    {
+      "model": "resnet18",
+      "label": "ResNet18",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": -0.1953192149233951,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": -0.19680992791575314,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": -0.19834988367961603,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -0.539417172647827,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": -0.1953192149233951,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.3932348668905239,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 7.3162403018599775,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": 0.7742978259501099,
+          "width": 512
+        }
+      }
+    },
+    {
+      "model": "vgg16_bn",
+      "label": "VGG16 BN",
+      "bdi": {
+        "fp32_dynamic": {
+          "saving": -0.19531361507529876,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.5182632086764394,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 1.310528665820443,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -0.490799070514214,
+          "width": 512
+        }
+      },
+      "fpc": {
+        "fp32_dynamic": {
+          "saving": -0.19531361507529876,
+          "width": 512
+        },
+        "int16_dynamic": {
+          "saving": 0.7524884912335494,
+          "width": 512
+        },
+        "int8_dynamic": {
+          "saving": 2.1153216222079663,
+          "width": 512
+        },
+        "int8_channel": {
+          "saving": -0.4767425242596657,
+          "width": 512
+        }
+      }
+    }
+  ],
+  "rep_keys": [
+    "fp32_dynamic",
+    "int16_dynamic",
+    "int8_dynamic",
+    "int8_channel"
+  ],
+  "accuracy": [
+    {
+      "model": "cct",
+      "label": "CCT",
+      "accuracy": 9.49,
+      "saving": 0.10155051763803824,
+      "codec": "bdi"
+    },
+    {
+      "model": "convnextv2_nano",
+      "label": "ConvNeXtV2 Nano",
+      "accuracy": 7.98,
+      "saving": -0.14002118467562052,
+      "codec": "bdi"
+    },
+    {
+      "model": "densenet121",
+      "label": "DenseNet121",
+      "accuracy": 10.0,
+      "saving": 0.362812440705107,
+      "codec": "bdi"
+    },
+    {
+      "model": "googlenet",
+      "label": "GoogLeNet",
+      "accuracy": 92.22,
+      "saving": 59.356208368466966,
+      "codec": "fpc"
+    },
+    {
+      "model": "inception_v3",
+      "label": "Inception v3",
+      "accuracy": 93.27,
+      "saving": 71.3416874418646,
+      "codec": "fpc"
+    },
+    {
+      "model": "mobilenet_v2",
+      "label": "MobileNetV2",
+      "accuracy": 10.22,
+      "saving": 0.5095926502602266,
+      "codec": "bdi"
+    },
+    {
+      "model": "mobilenet_v4",
+      "label": "MobileNetV4",
+      "accuracy": 10.0,
+      "saving": 0.6682433945364941,
+      "codec": "bdi"
+    },
+    {
+      "model": "resnet18",
+      "label": "ResNet18",
+      "accuracy": 92.56,
+      "saving": 7.3162403018599775,
+      "codec": "fpc"
+    },
+    {
+      "model": "vgg16_bn",
+      "label": "VGG16 BN",
+      "accuracy": 93.48,
+      "saving": 2.1153216222079663,
+      "codec": "fpc"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+role,representation,codec,block_id,layer,sample_id,offset,canonical_B,serialized_B,tied_max_blocks
+activation_output,fp32,bdi,5998,conv1,604,0,65,71,61
+activation_output,fp32,fpc,5998,conv1,604,0,65,71,54
+activation_output,int16,bdi,7020,conv1,604,0,65,71,63
+activation_output,int16,fpc,7020,conv1,604,0,65,71,50
+activation_output,int8,bdi,7531,conv1,604,0,65,71,64
+activation_output,int8,fpc,7531,conv1,604,0,65,71,31
+weights,fp32,bdi,496,conv1,,0,65,71,24
+weights,fp32,fpc,496,conv1,,0,65,71,24
+weights,int16,bdi,3564,conv1,,0,65,71,20
+weights,int16,fpc,3564,conv1,,0,65,71,17
+weights,int8,bdi,4844,conv1,,0,65,71,18
+weights,int8,fpc,4844,conv1,,0,65,71,10

@@ -1,0 +1,818 @@
+[
+  {
+    "path": "Results\\activation_all_models_smoke\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 5446909
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\activation_block_size_histograms.csv",
+    "bytes": 12872699
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\activation_model_summary.csv",
+    "bytes": 18918
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\activation_module_summary.csv",
+    "bytes": 1896079
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\activation_pattern_histograms.csv",
+    "bytes": 5258972
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\activation_summary.csv",
+    "bytes": 3054901
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\layer_family_summary.csv",
+    "bytes": 91730
+  },
+  {
+    "path": "Results\\activation_all_models_smoke\\manifest.json",
+    "bytes": 46443
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 48677
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\activation_block_size_histograms.csv",
+    "bytes": 121872
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\activation_model_summary.csv",
+    "bytes": 2487
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\activation_module_summary.csv",
+    "bytes": 45626
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\activation_pattern_histograms.csv",
+    "bytes": 127630
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\activation_summary.csv",
+    "bytes": 82721
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\layer_family_summary.csv",
+    "bytes": 12247
+  },
+  {
+    "path": "Results\\activation_invocation_smoke\\manifest.json",
+    "bytes": 5600
+  },
+  {
+    "path": "Results\\activation_smoke\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 858700
+  },
+  {
+    "path": "Results\\activation_smoke\\activation_block_size_histograms.csv",
+    "bytes": 1939370
+  },
+  {
+    "path": "Results\\activation_smoke\\activation_model_summary.csv",
+    "bytes": 6679
+  },
+  {
+    "path": "Results\\activation_smoke\\activation_module_summary.csv",
+    "bytes": 288871
+  },
+  {
+    "path": "Results\\activation_smoke\\activation_pattern_histograms.csv",
+    "bytes": 769862
+  },
+  {
+    "path": "Results\\activation_smoke\\activation_summary.csv",
+    "bytes": 478939
+  },
+  {
+    "path": "Results\\activation_smoke\\layer_family_summary.csv",
+    "bytes": 30491
+  },
+  {
+    "path": "Results\\activation_smoke\\manifest.json",
+    "bytes": 4803
+  },
+  {
+    "path": "Results\\bdi_fpc\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 67303034
+  },
+  {
+    "path": "Results\\bdi_fpc\\activation_block_size_histograms.csv",
+    "bytes": 129638851
+  },
+  {
+    "path": "Results\\bdi_fpc\\activation_model_summary.csv",
+    "bytes": 173808
+  },
+  {
+    "path": "Results\\bdi_fpc\\activation_module_summary.csv",
+    "bytes": 18067181
+  },
+  {
+    "path": "Results\\bdi_fpc\\activation_pattern_histograms.csv",
+    "bytes": 47836475
+  },
+  {
+    "path": "Results\\bdi_fpc\\activation_summary.csv",
+    "bytes": 2749485719
+  },
+  {
+    "path": "Results\\bdi_fpc\\bdi_fpc_difference_histograms.csv",
+    "bytes": 4127911
+  },
+  {
+    "path": "Results\\bdi_fpc\\block_size_histograms.csv",
+    "bytes": 8828121
+  },
+  {
+    "path": "Results\\bdi_fpc\\compression_results_technical.html",
+    "bytes": 11946070
+  },
+  {
+    "path": "Results\\bdi_fpc\\experiment_and_data_inventory.md",
+    "bytes": 10730
+  },
+  {
+    "path": "Results\\bdi_fpc\\layer_family_summary.csv",
+    "bytes": 992444
+  },
+  {
+    "path": "Results\\bdi_fpc\\layer_summary.csv",
+    "bytes": 7072640
+  },
+  {
+    "path": "Results\\bdi_fpc\\manifest.json",
+    "bytes": 47889
+  },
+  {
+    "path": "Results\\bdi_fpc\\model_summary.csv",
+    "bytes": 134369
+  },
+  {
+    "path": "Results\\bdi_fpc\\pattern_histograms.csv",
+    "bytes": 13328192
+  },
+  {
+    "path": "Results\\bdi_fpc\\report_analysis.html",
+    "bytes": 36455
+  },
+  {
+    "path": "Results\\bdi_fpc\\report_analysis_detailed.html",
+    "bytes": 368104
+  },
+  {
+    "path": "Results\\bdi_fpc\\report_analysis_explained_weightsandactivations.html",
+    "bytes": 548707
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\bdi_fpc_difference_histograms.csv",
+    "bytes": 5023
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\block_size_histograms.csv",
+    "bytes": 15195
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\layer_summary.csv",
+    "bytes": 23109
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\manifest.json",
+    "bytes": 2049
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\model_summary.csv",
+    "bytes": 1240
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\pattern_histograms.csv",
+    "bytes": 61111
+  },
+  {
+    "path": "Results\\bdi_fpc_smoke\\block_size_histograms.csv",
+    "bytes": 43620
+  },
+  {
+    "path": "Results\\bdi_fpc_smoke\\layer_summary.csv",
+    "bytes": 67575
+  },
+  {
+    "path": "Results\\bdi_fpc_smoke\\manifest.json",
+    "bytes": 2027
+  },
+  {
+    "path": "Results\\bdi_fpc_smoke\\model_summary.csv",
+    "bytes": 3252
+  },
+  {
+    "path": "Results\\bdi_fpc_smoke\\pattern_histograms.csv",
+    "bytes": 183965
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 374961
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\activation_block_size_histograms.csv",
+    "bytes": 899638
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\activation_model_summary.csv",
+    "bytes": 2545
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\activation_module_summary.csv",
+    "bytes": 100765
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\activation_pattern_histograms.csv",
+    "bytes": 256314
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\activation_summary.csv",
+    "bytes": 160927
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\bdi_fpc_difference_histograms.csv",
+    "bytes": 5589
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\block_size_histograms.csv",
+    "bytes": 16673
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\layer_family_summary.csv",
+    "bytes": 13140
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\layer_summary.csv",
+    "bytes": 38204
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\manifest.json",
+    "bytes": 6336
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\model_summary.csv",
+    "bytes": 2189
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\pattern_histograms.csv",
+    "bytes": 67317
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 374961
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\activation_block_size_histograms.csv",
+    "bytes": 899638
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\activation_model_summary.csv",
+    "bytes": 2545
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\activation_module_summary.csv",
+    "bytes": 100765
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\activation_pattern_histograms.csv",
+    "bytes": 256314
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\activation_summary.csv",
+    "bytes": 161604
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\bdi_fpc_difference_histograms.csv",
+    "bytes": 5589
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\block_size_histograms.csv",
+    "bytes": 16673
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\layer_family_summary.csv",
+    "bytes": 13140
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\layer_summary.csv",
+    "bytes": 38204
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\manifest.json",
+    "bytes": 6348
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\model_summary.csv",
+    "bytes": 2189
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\pattern_histograms.csv",
+    "bytes": 67317
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\bdi_fpc_difference_histograms.csv",
+    "bytes": 5589
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\block_size_histograms.csv",
+    "bytes": 16673
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\layer_family_summary.csv",
+    "bytes": 3765
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\layer_summary.csv",
+    "bytes": 38204
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\manifest.json",
+    "bytes": 4085
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\model_summary.csv",
+    "bytes": 2189
+  },
+  {
+    "path": "Results\\weight_compatibility_smoke\\pattern_histograms.csv",
+    "bytes": 67317
+  },
+  {
+    "path": "Results\\activation_smoke\\report\\index.html",
+    "bytes": 3802
+  },
+  {
+    "path": "Results\\bdi_fpc\\report\\index.html",
+    "bytes": 404402
+  },
+  {
+    "path": "Results\\bdi_fpc_layer_smoke\\report\\index.html",
+    "bytes": 8732
+  },
+  {
+    "path": "Results\\bdi_fpc_smoke\\report\\index.html",
+    "bytes": 3558
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke\\report\\index.html",
+    "bytes": 5007
+  },
+  {
+    "path": "Results\\weights_activations_combined_smoke_final\\report\\index.html",
+    "bytes": 5007
+  },
+  {
+    "path": "Results2\\phase1_preview\\analysis_manifest.json",
+    "bytes": 2581
+  },
+  {
+    "path": "Results2\\phase1_preview\\experiment_manifest.json",
+    "bytes": 2077
+  },
+  {
+    "path": "Results2\\phase1_preview\\HOW_TO_READ_AND_PRESENT_REPORT.md",
+    "bytes": 44694
+  },
+  {
+    "path": "Results2\\phase1_preview\\report_analysis_explained_preview.html",
+    "bytes": 1916817
+  },
+  {
+    "path": "Results2\\phase1_preview\\report_professor_preview.html",
+    "bytes": 1883151
+  },
+  {
+    "path": "Results2\\phase1_preview\\report_professor_preview_v2.html",
+    "bytes": 1837691
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\analysis_manifest.json",
+    "bytes": 2539
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\experiment_manifest.json",
+    "bytes": 6992
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\HOW_TO_READ_AND_PRESENT_REPORT.md",
+    "bytes": 40899
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\report_analysis_explained.html",
+    "bytes": 1816048
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\report_professor.html",
+    "bytes": 1784913
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\report_professor_v2.html",
+    "bytes": 1743478
+  },
+  {
+    "path": "Results2\\phase1_smoke\\experiment_manifest.json",
+    "bytes": 3737
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\experiment_manifest.json",
+    "bytes": 6992
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\activation_stability.csv",
+    "bytes": 21385473
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\block_distribution_summary.csv",
+    "bytes": 1852711
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\capacity_percentiles.csv",
+    "bytes": 217437
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\codec_comparison.csv",
+    "bytes": 176795
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\codec_mode_summary.csv",
+    "bytes": 1500665
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\correlation_summary.csv",
+    "bytes": 2671957
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\experiment_matrix.csv",
+    "bytes": 46925
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\layer_summary.csv",
+    "bytes": 1026768
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\layer_type_summary.csv",
+    "bytes": 1005979
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\model_summary.csv",
+    "bytes": 348760
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\near_redundancy_summary.csv",
+    "bytes": 974456
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\redundancy_summary.csv",
+    "bytes": 754290
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\spatial_clustering_summary.csv",
+    "bytes": 6978555
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\threshold_fit_summary.csv",
+    "bytes": 3717339
+  },
+  {
+    "path": "Results2\\phase1_preview\\summaries\\worst_blocks.csv",
+    "bytes": 550971
+  },
+  {
+    "path": "Results2\\phase1_preview\\synthetic_raw\\activation_block_results.parquet",
+    "bytes": 4106710
+  },
+  {
+    "path": "Results2\\phase1_preview\\synthetic_raw\\block_results.parquet",
+    "bytes": 691073
+  },
+  {
+    "path": "Results2\\phase1_preview\\synthetic_raw\\near_redundancy_results.parquet",
+    "bytes": 1987011
+  },
+  {
+    "path": "Results2\\phase1_preview\\synthetic_raw\\redundancy_results.parquet",
+    "bytes": 1353692
+  },
+  {
+    "path": "Results2\\phase1_preview\\synthetic_raw\\source_blocks.parquet",
+    "bytes": 6184742
+  },
+  {
+    "path": "Results2\\phase1_preview\\synthetic_raw\\tensor_sources.parquet",
+    "bytes": 91142
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\activation_stability.csv",
+    "bytes": 3845032
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\block_distribution_summary.csv",
+    "bytes": 638385
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\capacity_percentiles.csv",
+    "bytes": 73226
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\codec_comparison.csv",
+    "bytes": 53472
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\codec_mode_summary.csv",
+    "bytes": 406936
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\correlation_summary.csv",
+    "bytes": 829066
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\experiment_matrix.csv",
+    "bytes": 11123
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\layer_summary.csv",
+    "bytes": 379344
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\layer_type_summary.csv",
+    "bytes": 290391
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\model_summary.csv",
+    "bytes": 104787
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\near_redundancy_summary.csv",
+    "bytes": 175931
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\redundancy_summary.csv",
+    "bytes": 150211
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\spatial_clustering_summary.csv",
+    "bytes": 715227
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\threshold_fit_summary.csv",
+    "bytes": 1231315
+  },
+  {
+    "path": "Results2\\phase1_reporting_validation\\summaries\\worst_blocks.csv",
+    "bytes": 199233
+  },
+  {
+    "path": "Results2\\phase1_smoke\\raw\\activation_block_results.parquet",
+    "bytes": 204507
+  },
+  {
+    "path": "Results2\\phase1_smoke\\raw\\block_results.parquet",
+    "bytes": 198215
+  },
+  {
+    "path": "Results2\\phase1_smoke\\raw\\near_redundancy_results.parquet",
+    "bytes": 45355
+  },
+  {
+    "path": "Results2\\phase1_smoke\\raw\\redundancy_results.parquet",
+    "bytes": 33878
+  },
+  {
+    "path": "Results2\\phase1_smoke\\reproducibility\\dataset_manifest.json",
+    "bytes": 510
+  },
+  {
+    "path": "Results2\\phase1_smoke\\reproducibility\\experiment_config.json",
+    "bytes": 1844
+  },
+  {
+    "path": "Results2\\phase1_smoke\\reproducibility\\full_run_feasibility.json",
+    "bytes": 1527
+  },
+  {
+    "path": "Results2\\phase1_smoke\\reproducibility\\model_hashes.json",
+    "bytes": 2558
+  },
+  {
+    "path": "Results2\\phase1_smoke\\reproducibility\\validation_results.json",
+    "bytes": 1615
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\raw\\activation_block_results.parquet",
+    "bytes": 394894
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\raw\\block_results.parquet",
+    "bytes": 165157
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\raw\\near_redundancy_results.parquet",
+    "bytes": 386259
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\raw\\redundancy_results.parquet",
+    "bytes": 11098
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\raw\\source_blocks.parquet",
+    "bytes": 836513
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\raw\\tensor_sources.parquet",
+    "bytes": 25573
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\reproducibility\\activation_calibration.json",
+    "bytes": 2962
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\reproducibility\\dataset_manifest.json",
+    "bytes": 459
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\reproducibility\\environment.json",
+    "bytes": 421
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\reproducibility\\experiment_config.json",
+    "bytes": 2082
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\reproducibility\\model_hashes.json",
+    "bytes": 2558
+  },
+  {
+    "path": "Results2\\phase1_smoke_v2\\reproducibility\\validation_results.json",
+    "bytes": 1788
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\PACKAGE_CONTENTS.md",
+    "bytes": 1148
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\PACKAGE_MANIFEST.csv",
+    "bytes": 11202
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\README.md",
+    "bytes": 2472
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\01_Reports\\01_Explained_Report.html",
+    "bytes": 548707
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\01_Reports\\02_Technical_Results_Report.html",
+    "bytes": 11946070
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\02_Key_Results\\activation_results.csv",
+    "bytes": 198292
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\02_Key_Results\\combined_results.csv",
+    "bytes": 95144
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\02_Key_Results\\overall_results.csv",
+    "bytes": 6771
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\02_Key_Results\\per_layer_results.csv",
+    "bytes": 4510258
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\02_Key_Results\\per_model_results.csv",
+    "bytes": 44857
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\02_Key_Results\\weight_results.csv",
+    "bytes": 143132
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 67303034
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\activation_block_size_histograms.csv",
+    "bytes": 129638851
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\activation_pattern_histograms.csv",
+    "bytes": 47836475
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\activation_sample_variability.csv",
+    "bytes": 942
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\bdi_fpc_difference_histograms.csv",
+    "bytes": 4127911
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\block_size_histograms.csv",
+    "bytes": 8828121
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\compression_ratio_histograms.csv",
+    "bytes": 10766
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\layer_family_summary.csv",
+    "bytes": 992444
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\03_Histograms_and_Distributions\\pattern_histograms.csv",
+    "bytes": 13328192
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\05_Experiment_Configuration\\configuration.json",
+    "bytes": 4253
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\05_Experiment_Configuration\\experiment_manifest.json",
+    "bytes": 47889
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\05_Experiment_Configuration\\model_checkpoint_hashes.csv",
+    "bytes": 1016
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\06_Reproducibility\\README_REPRODUCE.md",
+    "bytes": 3031
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\activation_bdi_fpc_difference_histograms.csv",
+    "bytes": 67303034
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\activation_block_size_histograms.csv",
+    "bytes": 129638851
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\activation_model_summary.csv",
+    "bytes": 173808
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\activation_module_summary.csv",
+    "bytes": 18067181
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\activation_pattern_histograms.csv",
+    "bytes": 47836475
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\activation_summary.csv",
+    "bytes": 2749485719
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\bdi_fpc_difference_histograms.csv",
+    "bytes": 4127911
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\block_size_histograms.csv",
+    "bytes": 8828121
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\layer_family_summary.csv",
+    "bytes": 992444
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\layer_summary.csv",
+    "bytes": 7072640
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\manifest.json",
+    "bytes": 47889
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\model_summary.csv",
+    "bytes": 134369
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\07_Raw_Results\\pattern_histograms.csv",
+    "bytes": 13328192
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\08_Notes_and_Limitations\\limitations.md",
+    "bytes": 1282
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\08_Notes_and_Limitations\\metric_definitions.md",
+    "bytes": 1683
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\06_Reproducibility\\analysis_scripts\\README.md",
+    "bytes": 2130
+  },
+  {
+    "path": "Compression_Study_Professor_Package\\06_Reproducibility\\compression_code\\README.md",
+    "bytes": 939
+  }
+]

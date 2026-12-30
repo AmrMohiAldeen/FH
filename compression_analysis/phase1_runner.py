@@ -126,6 +126,8 @@ def run(args, argv=None) -> int:
     output = args.output.resolve()
     raw_dir = output / "raw"
     repro = output / "reproducibility"
+    if (output / 'experiment_manifest.json').exists() or (raw_dir.exists() and any(raw_dir.glob('*.parquet'))):
+        raise FileExistsError(f'Preserving existing experiment output: {output}. Use a new --output directory; this runner does not resume.')
     raw_dir.mkdir(parents=True, exist_ok=True)
     repro.mkdir(parents=True, exist_ok=True)
     manifest_path = output / "experiment_manifest.json"

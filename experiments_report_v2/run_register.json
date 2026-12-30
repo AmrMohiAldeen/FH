@@ -1,0 +1,110 @@
+[
+  {
+    "folder": "Results/activation_all_models_smoke",
+    "state": "complete",
+    "scope": "cct, convnextv2_nano, densenet121, googlenet, inception_v3, mobilenet_v2, mobilenet_v4, resnet18, vgg16_bn",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/activation_invocation_smoke",
+    "state": "complete",
+    "scope": "cct",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/activation_smoke",
+    "state": "complete",
+    "scope": "mobilenet_v4",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/bdi_fpc",
+    "state": "complete",
+    "scope": "cct, convnextv2_nano, densenet121, googlenet, inception_v3, mobilenet_v2, mobilenet_v4, resnet18, vgg16_bn",
+    "kind": "Scientific run / audit"
+  },
+  {
+    "folder": "Results/bdi_fpc_layer_smoke",
+    "state": "complete",
+    "scope": "mobilenet_v4",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/bdi_fpc_smoke",
+    "state": "complete",
+    "scope": "mobilenet_v4",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/weight_compatibility_smoke",
+    "state": "complete",
+    "scope": "mobilenet_v4",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/weights_activations_combined_smoke",
+    "state": "complete",
+    "scope": "mobilenet_v4",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results/weights_activations_combined_smoke_final",
+    "state": "complete",
+    "scope": "mobilenet_v4",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results2/phase1_preview",
+    "state": "complete",
+    "scope": "synthetic_resnet, synthetic_vgg, synthetic_mobile",
+    "kind": "Synthetic preview"
+  },
+  {
+    "folder": "Results2/phase1_reporting_validation",
+    "state": "complete",
+    "scope": "resnet18",
+    "kind": "Reporting copy"
+  },
+  {
+    "folder": "Results2/phase1_smoke",
+    "state": "complete",
+    "scope": "resnet18",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results2/phase1_smoke_v2",
+    "state": "complete",
+    "scope": "resnet18",
+    "kind": "Smoke/software check"
+  },
+  {
+    "folder": "Results3/convnext_checkpoint_audit_20261020",
+    "state": "complete",
+    "scope": "10,000 fresh FP32 predictions; 4 training-input diagnostics",
+    "kind": "Scientific run / audit"
+  },
+  {
+    "folder": "Results3/full_accuracy_20261019",
+    "state": "complete",
+    "scope": "99 configurations/evaluations",
+    "kind": "Scientific run / audit"
+  },
+  {
+    "folder": "Results3/validated_20261014",
+    "state": "complete",
+    "scope": "58 completed shards; 2,082,232 source-block observations",
+    "kind": "Scientific run / audit"
+  },
+  {
+    "folder": "Results3/weight_widths_20261019",
+    "state": "complete",
+    "scope": "48 configurations/evaluations",
+    "kind": "Scientific run / audit"
+  },
+  {
+    "folder": "Results3/weight_widths_all_models_20261019",
+    "state": "complete",
+    "scope": "216 configurations/evaluations",
+    "kind": "Scientific run / audit"
+  }
+]
